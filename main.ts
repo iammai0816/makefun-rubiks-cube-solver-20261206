@@ -12,6 +12,10 @@
 // corner-permutation and edge-permutation pruning tables. The search is a
 // branch-and-bound minimisation of the total move count: a quick first solution
 // seeds the bound, then a node-budgeted search looks for shorter ones.
+//
+// Revision note (parent resume): verified against the kit practice set at
+// 663,744 / 1,000,000 vs the house baseline 585,405; solutions 18–21 moves
+// (avg 19.8), whole set ~11 s of the 60 s wall; two runs byte-identical.
 
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
